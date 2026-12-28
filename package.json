@@ -11,6 +11,7 @@
     "enableMultiJS": false,
     "targetPlatforms": ["emery"],
     "watchapp": {"watchface": true},
-    "messageKeys": {"Temperature": 0, "High": 1, "Low": 2, "Sunrise": 3, "Sunset": 4, "WeatherStatus": 5, "AgendaOne": 6, "AgendaTwo": 7}
+    "capabilities": ["location"],
+    "messageKeys": {"Temperature": 0, "High": 1, "Low": 2, "Sunrise": 3, "Sunset": 4, "WeatherStatus": 5, "AgendaOne": 6, "AgendaTwo": 7, "SolarLatitude": 8, "SolarDeclination": 9, "SolarNoon": 10, "SolarValid": 11, "Refresh": 12, "SolarState": 13, "WeatherUpdatedAt": 14}
   }
 }
