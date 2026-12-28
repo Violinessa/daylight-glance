@@ -1,0 +1,16 @@
+{
+  "name": "daylight-glance",
+  "author": "Sandra and Copilot",
+  "version": "0.1.0",
+  "private": true,
+  "keywords": ["pebble-app"],
+  "pebble": {
+    "displayName": "Daylight Glance",
+    "uuid": "1dd8f3ab-00d1-4f39-90a7-54e729a5f1d2",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": ["emery"],
+    "watchapp": {"watchface": true},
+    "messageKeys": {"Temperature": 0, "High": 1, "Low": 2, "Sunrise": 3, "Sunset": 4, "WeatherStatus": 5, "AgendaOne": 6, "AgendaTwo": 7}
+  }
+}
